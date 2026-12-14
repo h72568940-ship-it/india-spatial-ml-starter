@@ -5,6 +5,7 @@ Exploratory spatial data analysis and baseline ML workflows on Indian district-l
 2. **`02_district_data_merge.ipynb`** — Reprojecting geographic coordinates (`EPSG:4326`) to metric UTM Zone 44N (`EPSG:32644`) for accurate district area computation and choropleth visualization.
 3. **`03_fuzzy_merge_and_neighbors.ipynb`** — Resolving historical vs. modern district boundary mismatches (70 vs. 75 Uttar Pradesh districts) and computing spatial contiguity neighbors.
 4. **`04_spatial_ml_baseline.ipynb`** — Engineering spatial lag features and demonstrating spatial data leakage by comparing Standard Random K-Fold ($R^2 = 0.479$) against Spatial Block Cross-Validation ($R^2 = 0.350$).
+5. **`05_real_up_climate_spatial_ml.ipynb`** — Integrating live satellite-derived climatology (`NASA POWER API`: surface temperature, humidity, solar irradiance) across all 75 Uttar Pradesh districts and quantifying real-world spatial leakage (Random K-Fold $R^2 = 0.836$ vs. Spatial Block CV $R^2 = 0.685$).
 
 ## Stack
 `Python` · `GeoPandas` · `Shapely` · `scikit-learn` · `Matplotlib`
